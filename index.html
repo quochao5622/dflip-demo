@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kỷ yếu — 12 doanh nghiệp</title>
+  <link rel="stylesheet" href="dist/dflip/css/dflip.min.css">
+  <link rel="stylesheet" href="dist/dflip/css/themify-icons.min.css">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #ece8df; color: #302c24; font-family: Arial, sans-serif; }
+    header { padding: 20px 24px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    h1 { margin: 0 0 6px; font-size: 23px; }
+    p { margin: 0; font-size: 14px; line-height: 1.6; }
+    a { color: #77551d; }
+    #book { width: 100%; }
+    footer { padding: 12px 24px 20px; text-align: center; font-size: 12px; }
+    @media (max-width: 600px) { header { align-items: flex-start; padding: 16px; } h1 { font-size: 19px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div><h1>Kỷ yếu 12 doanh nghiệp</h1><p>Nhấp hoặc kéo góc trang để lật sách.</p></div>
+    <a href="ky-yeu.pdf" target="_blank" rel="noopener">Mở PDF gốc</a>
+  </header>
+  <main><div class="_df_book" id="book"></div></main>
+  <footer>Powered by <a href="https://js.dearflip.com/">DearFlip</a> Lite 1.7.36 · Bản thử nghiệm phi thương mại · <a href="DEARFLIP-LICENSE.txt">Giấy phép</a></footer>
+  <script src="dist/dflip/js/libs/jquery.min.js"></script>
+  <script>
+    var dFlipLocation = 'dist/dflip/';
+    var option_book = {
+      source: 'sample-local-pdf.pdf',
+      webgl: true,
+      maxTextureSize: 1600,
+      height: Math.max(400, window.innerHeight - 140),
+      backgroundColor: '#ece8df',
+      duration: 800,
+      soundEnable: true,
+      enableDownload: true,
+      autoEnableOutline: false,
+      autoEnableThumbnail: false
+    };
+  </script>
+  <script src="dist/dflip/js/dflip.min.js"></script>
+</body>
+</html>
